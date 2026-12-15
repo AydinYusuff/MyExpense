@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Token dasar dari design system v1. Dilengkapi saat membangun dashboard. */
+:root {
+  --background: #f6f4ef;
+  --foreground: #1d1d1a;
+  --muted: #5f5d55;
+  --brand: #1f5f4a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141513;
+    --foreground: #ecebe6;
+    --muted: #a3a198;
+    --brand: #6cc3a2;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --font-sans: var(--font-jakarta);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
