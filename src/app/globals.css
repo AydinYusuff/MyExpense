@@ -6,6 +6,11 @@
   --foreground: #1d1d1a;
   --muted: #5f5d55;
   --brand: #1f5f4a;
+  --on-brand: #ffffff;
+  --card: #ffffff;
+  --line: #e4e1d8;
+  --danger: #b4432f;
+  --mint: #e3f1ea;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -14,6 +19,11 @@
     --foreground: #ecebe6;
     --muted: #a3a198;
     --brand: #6cc3a2;
+    --on-brand: #0f2a20;
+    --card: #1e201d;
+    --line: #34362f;
+    --danger: #ef8a74;
+    --mint: #17231e;
   }
 }
 
@@ -22,7 +32,16 @@
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
   --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-danger: var(--danger);
   --font-sans: var(--font-jakarta);
+}
+
+/* Latar gradasi mint lembut (halaman login, nanti juga dashboard). */
+.bg-mint {
+  background: linear-gradient(180deg, var(--mint), var(--background) 70%);
 }
 
 body {
